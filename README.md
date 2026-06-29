@@ -18,6 +18,11 @@ An end-to-end Computer Vision project that utilizes **TensorFlow 2.x** and **Ker
 
 ## 🛠️ Dataset & Preprocessing Pipeline
 
+## 💾 Dataset : https://www.kaggle.com/datasets/sachinpatel21/az-handwritten-alphabets-in-csv-format
+To execute this notebook, download the **A-Z Handwritten Alphabets** dataset from Kaggle and upload the zip file to your runtime environment.
+
+
+
 The dataset consists of **372,450 grayscale images** of handwritten letters scaled to a uniform $28 \times 28$ pixel grid.
 
 1. **Train/Test Stratification:** Splitting the dataset using a strict `80/20` ratio to ensure robust final evaluation metrics.
